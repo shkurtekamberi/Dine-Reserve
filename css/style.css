@@ -6,18 +6,26 @@
 }
 
 body {
-    background-color: #111111;
+    background-color: #100D0D;
     color: #E9DFD5;
     font-family: Arial, sans-serif;
 }
 
+a {
+    transition: 0.3s;
+}
+
+/* HEADER */
+
 .header {
     width: 100%;
-    padding: 20px 7%;
+    min-height: 80px;
+    padding: 15px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #111111;
+    background-color: #100D0D;
+    border-bottom: 1px solid #30201F;
 }
 
 .logo {
@@ -25,35 +33,603 @@ body {
     align-items: center;
     gap: 12px;
 }
+
 .logo img {
-    width: 80px;
-    height: 80px;
-    object-fit: contain;
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 50%;
 }
 
 .logo h2 {
-    color: #E9DFD5;
+    font-family: Georgia, serif;
     font-size: 25px;
+    color: #E9DFD5;
 }
 
 .header nav ul {
     display: flex;
+    align-items: center;
+    gap: 25px;
     list-style: none;
-    gap: 30px;
 }
 
 .header nav ul li a {
     color: #E9DFD5;
     text-decoration: none;
-    font-size: 15px;
-    transition: 0.3s;
+    font-size: 14px;
 }
 
 .header nav ul li a:hover {
-    color: #B34A5A;
+    color: #B33B4C;
 }
-.hero-image img {
-    width: 600px;
-    height: 450px;
+
+/* HOME PAGE */
+
+.ballina {
+    min-height: 570px;
+    padding: 55px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: #100D0D;
+    position: relative;
+}
+
+.ballina > .ballina {
+    width: 43%;
+    min-height: auto;
+    padding: 0;
+    display: block;
+}
+
+.ballina h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    font-weight: normal;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.ballina h1 span {
+    display: block;
+    color: #A52C40;
+    font-style: italic;
+}
+
+.ballina p {
+    color: #C9BDB4;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.ballina-button {
+    display: inline-block;
+    background-color: #781727;
+    color: white;
+    text-decoration: none;
+    padding: 14px 27px;
+    border-radius: 30px;
+}
+
+.ballina-button:hover {
+    background-color: #A52C40;
+}
+
+.ballina-image {
+    width: 55%;
+}
+
+.ballina-image img {
+    width: 100%;
+    height: 440px;
     object-fit: cover;
+    border-radius: 8px;
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 25px;
+    left: 7%;
+    display: flex;
+    gap: 12px;
+}
+
+.slider-dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #81736D;
+}
+
+.slider-dots span:first-child {
+    background-color: #A52C40;
+}
+
+/* ABOUT PAGE */
+
+.about-intro {
+    min-height: 500px;
+    padding: 65px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background-color: #100D0D;
+}
+
+.about-text {
+    width: 45%;
+}
+
+.about-text p:first-child {
+    color: #B34A5A;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.about-text h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: #C9BDB4;
+    line-height: 1.8;
+}
+
+.about-image {
+    width: 50%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.our-mission {
+    padding: 75px 15%;
+    text-align: center;
+    background-color: #18382D;
+}
+
+.our-mission h2,
+.why-choose h2,
+.about-end h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 22px;
+}
+
+.our-mission p {
+    color: #D0C5BA;
+    line-height: 1.8;
+}
+
+.why-choose {
+    padding: 80px 7%;
+    text-align: center;
+    background-color: #171313;
+}
+
+.features {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.features article {
+    flex: 1;
+    padding: 35px 25px;
+    background-color: #211B19;
+    border: 1px solid #382724;
+    border-radius: 8px;
+}
+
+.features h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.features p {
+    color: #BDB0A7;
+    line-height: 1.7;
+}
+
+.about-end {
+    padding: 75px 10%;
+    text-align: center;
+    background-color: #641B28;
+}
+
+.about-end p {
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.about-end a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border: 1px solid #E9DFD5;
+    border-radius: 25px;
+}
+
+.about-end a:hover {
+    background-color: #100D0D;
+}
+
+/* RESTAURANTS PAGE */
+
+.restaurants-intro {
+    padding: 75px 15%;
+    text-align: center;
+    background-color: #100D0D;
+}
+
+.restaurants-intro p:first-child {
+    color: #B34A5A;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.restaurants-intro h1 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.restaurants-intro p:last-child {
+    color: #BDB0A7;
+    line-height: 1.8;
+}
+
+.categories {
+    padding: 65px 5%;
+    text-align: center;
+    background-color: #18382D;
+}
+
+.categories h2,
+.restaurant-list h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: normal;
+    margin-bottom: 35px;
+}
+
+.category-list {
+    display: flex;
+    gap: 20px;
+}
+
+.category-list article {
+    flex: 1;
+    padding: 28px 15px;
+    background-color: #211B19;
+    border: 1px solid #49302C;
+    border-radius: 8px;
+}
+
+.category-list h3 {
+    font-family: Georgia, serif;
+    margin-bottom: 12px;
+}
+
+.category-list p {
+    color: #BDB0A7;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.restaurant-list {
+    padding: 80px 5%;
+    text-align: center;
+    background-color: #171313;
+}
+
+.restaurant-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.restaurant-card {
+    width: calc(25% - 19px);
+    background-color: #211B19;
+    border: 1px solid #382724;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-5px);
+    border-color: #8B2635;
+}
+
+.restaurant-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.restaurant-card h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    padding: 18px 15px 10px;
+}
+
+.restaurant-card p {
+    color: #BDB0A7;
+    font-size: 13px;
+    line-height: 1.6;
+    padding: 0 15px;
+    margin-bottom: 12px;
+}
+
+.restaurant-card a {
+    display: inline-block;
+    margin: 5px 15px;
+    padding: 10px 16px;
+    background-color: #781727;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.restaurant-card a:hover {
+    background-color: #A52C40;
+}
+
+.reservation-invitation {
+    padding: 75px 10%;
+    text-align: center;
+    background-color: #641B28;
+}
+
+.reservation-invitation h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.reservation-invitation p {
+    margin-bottom: 25px;
+}
+
+.reservation-invitation a {
+    display: inline-block;
+    padding: 13px 25px;
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    border-radius: 25px;
+}
+
+/* LOGIN AND REGISTER */
+
+.login-section,
+.register-section {
+    min-height: 650px;
+    padding: 65px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: #171313;
+    background-image: linear-gradient(
+        90deg,
+        rgba(16, 13, 13, 0.65),
+        rgba(16, 13, 13, 0.95)
+    );
+}
+
+.login-content,
+.register-content {
+    width: 450px;
+    padding: 35px;
+    background-color: #100D0D;
+    border: 1px solid #49302C;
+    border-radius: 12px;
+}
+
+.login-content h1,
+.register-content h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.login-content > p,
+.register-content > p {
+    color: #BDB0A7;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px;
+    background-color: #211B19;
+    border: 1px solid #49302C;
+    border-radius: 7px;
+    color: white;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #A52C40;
+}
+
+.form-group input::placeholder {
+    color: #968780;
+}
+
+.form-options {
+    margin: 18px 0;
+    color: #C9BDB4;
+    font-size: 13px;
+}
+
+.form-options input {
+    accent-color: #8B2635;
+    margin-right: 7px;
+}
+
+.login-content form button,
+.register-content form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #781727;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-content form button:hover,
+.register-content form button:hover {
+    background-color: #A52C40;
+}
+
+.login-content .register-link,
+.register-content .login-link {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.register-link a,
+.login-link a {
+    color: #D58A91;
+    text-decoration: none;
+}
+
+.register-link a:hover,
+.login-link a:hover {
+    color: white;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: #0B0909;
+    text-align: center;
+    padding: 35px 15px;
+    border-top: 1px solid #30201F;
+}
+
+.footer h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #BDB0A7;
+    margin: 8px 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .ballina,
+    .about-intro {
+        flex-direction: column;
+    }
+
+    .ballina > .ballina,
+    .ballina-image,
+    .about-text,
+    .about-image {
+        width: 100%;
+    }
+
+    .ballina h1 {
+        font-size: 42px;
+    }
+
+    .features,
+    .category-list {
+        flex-wrap: wrap;
+    }
+
+    .restaurant-card {
+        width: calc(50% - 13px);
+    }
+
+    .login-section,
+    .register-section {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .ballina-image img,
+    .about-image img {
+        height: 280px;
+    }
+
+    .ballina h1 {
+        font-size: 36px;
+    }
+
+    .features,
+    .category-list {
+        flex-direction: column;
+    }
+
+    .restaurant-card {
+        width: 100%;
+    }
+
+    .login-content,
+    .register-content {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .restaurants-intro h1 {
+        font-size: 32px;
+    }
 }
