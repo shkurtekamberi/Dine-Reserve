@@ -301,7 +301,10 @@ a {
     text-align: center;
     background-color: #171313;
 }
-
+.restaurant-list h2 {
+    position: relative;
+    top: -30px;
+}
 .restaurant-container {
     display: flex;
     flex-wrap: wrap;
