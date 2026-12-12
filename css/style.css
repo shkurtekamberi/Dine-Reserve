@@ -295,43 +295,6 @@ a {
     line-height: 1.8;
 }
 
-.categories {
-    padding: 65px 5%;
-    text-align: center;
-    background-color: #18382D;
-}
-
-.categories h2,
-.restaurant-list h2 {
-    font-family: Georgia, serif;
-    font-size: 34px;
-    font-weight: normal;
-    margin-bottom: 35px;
-}
-
-.category-list {
-    display: flex;
-    gap: 20px;
-}
-
-.category-list article {
-    flex: 1;
-    padding: 28px 15px;
-    background-color: #211B19;
-    border: 1px solid #49302C;
-    border-radius: 8px;
-}
-
-.category-list h3 {
-    font-family: Georgia, serif;
-    margin-bottom: 12px;
-}
-
-.category-list p {
-    color: #BDB0A7;
-    font-size: 14px;
-    line-height: 1.6;
-}
 
 .restaurant-list {
     padding: 80px 5%;
