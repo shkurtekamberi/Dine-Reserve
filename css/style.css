@@ -625,3 +625,37 @@ a {
     font-size: 14px;
     line-height: 1.6;
 }
+
+
+
+#reservationForm {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    color: #E9DFD5;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    background-color: #100D0D;
+    border: 1px solid #493333;
+    border-radius: 6px;
+    color: #E9DFD5;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
