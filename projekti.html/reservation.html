@@ -5,22 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reserve a Table | DineReserve</title>
-    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
     <header class="header">
+
         <div class="logo">
-            <a href="index.html">DineReserve</a>
+            <img src="fotot/logo.png" alt="DineReserve Logo">
+            <h2>DineReserve</h2>
         </div>
 
         <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="restaurants.html">Restaurants</a>
-            <a href="login.html">Login</a>
-            <a href="register.html">Register</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="restaurants.html">Book a Table</a></li>
+            </ul>
         </nav>
+
     </header>
 
     <section class="reservation">
@@ -90,9 +96,10 @@
                 <label for="restaurant">Choose Restaurant</label>
                 <select id="restaurant" required>
                     <option value="">Select a restaurant</option>
-                    <option>Restaurant 1</option>
-                    <option>Restaurant 2</option>
-                    <option>Restaurant 3</option>
+                    <option>Ember</option>
+                    <option>Ysabel Society</option>
+                    <option>Melaverde</option>
+                       <option>House Of Ruby</option>
                 </select>
             </div>
 
@@ -111,6 +118,15 @@
     </section>
 
     <script src="reservation.js"></script>
+
+
+
+    <div id="popup" class="popup">
+    <h2>Reservation Successful!</h2>
+    <p>Your reservation has been confirmed.</p>
+    <button onclick="mbyllPopup()">OK</button>
+</div>
+
 
 </body>
 </html>
