@@ -595,3 +595,33 @@ a {
         font-size: 32px;
     }
 }
+
+
+/* faqja e rezervimitt */
+
+.reservation {
+    width: 90%;
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #1A1515;
+    border: 1px solid #392525;
+    border-radius: 12px;
+}
+
+.reservation-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.reservation-title h1 {
+    color: #E9DFD5;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.reservation-title p {
+    color: #B9AAA0;
+    font-size: 14px;
+    line-height: 1.6;
+}
