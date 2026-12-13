@@ -1,15 +1,18 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reserve a Table | DineReserve</title>
-  <link rel="stylesheet" href="../css/style.css">
+    <title>Reservation - DineReserve</title>
+
+    <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
 
-    <header class="header">
+  <header class="header">
 
         <div class="logo">
             <img src="fotot/logo.png" alt="DineReserve Logo">
@@ -29,84 +32,90 @@
 
     </header>
 
+
+
     <section class="reservation">
+
         <div class="reservation-title">
-            <h1>Reserve Your Table</h1>
-            <p>Make your dining experience special. Book your table today.</p>
+            <h1>Make a Reservation</h1>
+            <p>Reserve your table and enjoy an unforgettable dining experience.</p>
         </div>
+
 
         <form id="reservationForm">
 
             <div class="form-group">
-                <label for="fullName">Full Name</label>
-                <input type="text" id="fullName" placeholder="Enter your name" required>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your full name" required>
             </div>
+
 
             <div class="form-group">
                 <label for="email">Email Address</label>
-                <input type="email" id="email" placeholder="Enter your email" required>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
             </div>
+
 
             <div class="form-group">
                 <label for="phone">Phone Number</label>
-                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                <input type="tel" id="phone" name="phone"
+                    placeholder="Enter your phone number" required>
             </div>
 
+
+            <div class="form-group">
+                <label for="restaurant">Choose Restaurant</label>
+
+                <select id="restaurant" name="restaurant" required>
+                    <option value="">Select a restaurant</option>
+                    <option value="Ember">Ember</option>
+                    <option value="houseofruby">House Of Ruby</option>
+                    <option value="Ysabel Society">Ysabel Society</option>
+                    <option value="Melaverde">Melaverde</option>
+                </select>
+            </div>
+
+
             <div class="form-row">
+
                 <div class="form-group">
                     <label for="date">Reservation Date</label>
-                    <input type="date" id="date" required>
+                    <input type="date" id="date" name="date" required>
                 </div>
 
                 <div class="form-group">
                     <label for="time">Reservation Time</label>
-                    <select id="time" required>
-                        <option value="">Select time</option>
-                        <option>12:00</option>
-                        <option>13:00</option>
-                        <option>14:00</option>
-                        <option>15:00</option>
-                        <option>16:00</option>
-                        <option>17:00</option>
-                        <option>18:00</option>
-                        <option>19:00</option>
-                        <option>20:00</option>
-                        <option>21:00</option>
-                    </select>
+                    <input type="time" id="time" name="time" required>
                 </div>
+
             </div>
+
 
             <div class="form-group">
                 <label for="guests">Number of Guests</label>
-                <select id="guests" required>
-                    <option value="">Select number of guests</option>
-                    <option>1 Person</option>
-                    <option>2 People</option>
-                    <option>3 People</option>
-                    <option>4 People</option>
-                    <option>5 People</option>
-                    <option>6 People</option>
-                    <option>7 People</option>
-                    <option>8 People</option>
-                    <option>9+ People</option>
+
+                <select id="guests" name="guests" required>
+                    <option value="">Select guests</option>
+                    <option value="1">1 Person</option>
+                    <option value="2">2 People</option>
+                    <option value="3">3 People</option>
+                    <option value="4">4 People</option>
+                    <option value="5">5 People</option>
+                    <option value="6">6 People</option>
+                    <option value="7">7 People</option>
+                    <option value="8">8 People</option>
                 </select>
             </div>
 
-            <div class="form-group">
-                <label for="restaurant">Choose Restaurant</label>
-                <select id="restaurant" required>
-                    <option value="">Select a restaurant</option>
-                    <option>Ember</option>
-                    <option>Ysabel Society</option>
-                    <option>Melaverde</option>
-                       <option>House Of Ruby</option>
-                </select>
-            </div>
 
             <div class="form-group">
                 <label for="requests">Special Requests</label>
-                <textarea id="requests" rows="4" placeholder="Any special requests? (Optional)"></textarea>
+                <textarea id="requests" name="requests"
+                    placeholder="Any special requests?"></textarea>
             </div>
+
 
             <button type="submit" class="reserve-btn">
                 Confirm Reservation
@@ -115,18 +124,29 @@
             <p id="reservationMessage"></p>
 
         </form>
+
     </section>
 
-    <script src="reservation.js"></script>
 
-
+    <!-- popupi per rezervimm -->
 
     <div id="popup" class="popup">
-    <h2>Reservation Successful!</h2>
-    <p>Your reservation has been confirmed.</p>
-    <button onclick="mbyllPopup()">OK</button>
-</div>
 
+        <div class="popup-content">
+
+            <h2>Reservation Successful!</h2>
+
+            <p>Your table has been reserved successfully.</p>
+
+            <button type="button" onclick="mbyllPopup()">OK</button>
+
+        </div>
+
+    </div>
+
+
+    <script src="projekti.js/reservation.js"></script>
 
 </body>
+
 </html>
