@@ -18,6 +18,7 @@ a {
 /* HEADER */
 
 .header {
+    width: 100%;
     min-height: 80px;
     padding: 15px 5%;
     display: flex;
@@ -48,19 +49,21 @@ a {
 
 .header nav ul {
     display: flex;
+    align-items: center;
     gap: 25px;
     list-style: none;
 }
 
-.header nav a {
+.header nav ul li a {
     color: #E9DFD5;
     text-decoration: none;
     font-size: 14px;
 }
 
-.header nav a:hover {
+.header nav ul li a:hover {
     color: #B33B4C;
 }
+
 /* HOME PAGE */
 
 .ballina {
@@ -76,6 +79,7 @@ a {
 .ballina-text {
     width: 43%;
 }
+
 .ballina h1 {
     font-family: Georgia, serif;
     font-size: 55px;
@@ -349,7 +353,10 @@ a {
 .restaurant-card a:hover {
     background-color: #A52C40;
 }
-
+.restaurant-list h2 {
+    position: relative;
+    top: -30px;
+}
 .reservation-invitation {
     padding: 75px 10%;
     text-align: center;
@@ -384,7 +391,7 @@ a {
     padding: 65px 7%;
     display: flex;
     align-items: center;
-    justify-content: flex-end;
+    justify-content: center;
     background-color: #171313;
     background-image: linear-gradient(
         90deg,
