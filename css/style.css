@@ -659,3 +659,71 @@ a {
     font-size: 14px;
     outline: none;
 }
+
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #A34B4B;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #887B75;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.reserve-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #713737;
+    color: #F5EAE0;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reserve-btn:hover {
+    background-color: #914747;
+}
+
+#reservationMessage {
+    text-align: center;
+    font-size: 14px;
+    color: #B9AAA0;
+}
+
+@media (max-width: 600px) {
+    .reservation {
+        padding: 25px 18px;
+        margin: 35px auto;
+    }
+
+    .reservation-title h1 {
+        font-size: 26px;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+}
