@@ -1,4 +1,6 @@
 
+/* GENERAL */
+
 * {
     margin: 0;
     padding: 0;
@@ -12,7 +14,72 @@ body {
 }
 
 a {
+    text-decoration: none;
     transition: 0.3s;
+}
+
+.logo h2,
+h1,
+.our-mission h2,
+.why-choose h2,
+.about-end h2,
+.features h3,
+.restaurant-card h3,
+.reservation-invitation h2,
+.footer h2 {
+    font-family: Georgia, serif;
+}
+
+h1,
+.our-mission h2,
+.why-choose h2,
+.about-end h2,
+.reservation-invitation h2 {
+    font-weight: normal;
+}
+
+/* BUTTONS */
+
+.ballina-button,
+.restaurant-card a,
+.login-content form button,
+.register-content form button,
+.reserve-btn,
+.popup-content button {
+    background-color: #781727;
+    color: white;
+}
+
+.ballina-button:hover,
+.restaurant-card a:hover,
+.login-content form button:hover,
+.register-content form button:hover,
+.reserve-btn:hover,
+.popup-content button:hover {
+    background-color: #A52C40;
+}
+
+.login-content form button,
+.register-content form button,
+.reserve-btn,
+.popup-content button {
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.ballina-button,
+.restaurant-card a,
+.about-end a,
+.reservation-invitation a {
+    display: inline-block;
+}
+
+.about-end a,
+.reservation-invitation a {
+    color: white;
+    padding: 13px 25px;
+    border-radius: 25px;
 }
 
 /* HEADER */
@@ -42,7 +109,6 @@ a {
 }
 
 .logo h2 {
-    font-family: Georgia, serif;
     font-size: 25px;
     color: #E9DFD5;
 }
@@ -56,7 +122,6 @@ a {
 
 .header nav ul li a {
     color: #E9DFD5;
-    text-decoration: none;
     font-size: 14px;
 }
 
@@ -64,26 +129,42 @@ a {
     color: #B33B4C;
 }
 
+/* HOME AND ABOUT */
+
+.ballina,
+.about-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #100D0D;
+}
+
+.ballina-image img,
+.about-image img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.ballina p,
+.about-text p {
+    color: #C9BDB4;
+}
+
 /* HOME PAGE */
 
 .ballina {
     min-height: 570px;
     padding: 55px 5%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
     gap: 40px;
-    background-color: #100D0D;
     position: relative;
 }
+
 .ballina-text {
     width: 43%;
 }
 
 .ballina h1 {
-    font-family: Georgia, serif;
     font-size: 55px;
-    font-weight: normal;
     line-height: 1.15;
     margin-bottom: 22px;
 }
@@ -95,23 +176,14 @@ a {
 }
 
 .ballina p {
-    color: #C9BDB4;
     font-size: 17px;
     line-height: 1.7;
     margin-bottom: 28px;
 }
 
 .ballina-button {
-    display: inline-block;
-    background-color: #781727;
-    color: white;
-    text-decoration: none;
     padding: 14px 27px;
     border-radius: 30px;
-}
-
-.ballina-button:hover {
-    background-color: #A52C40;
 }
 
 .ballina-image {
@@ -119,9 +191,7 @@ a {
 }
 
 .ballina-image img {
-    width: 100%;
     height: 440px;
-    object-fit: cover;
     border-radius: 8px;
 }
 
@@ -149,33 +219,30 @@ a {
 .about-intro {
     min-height: 500px;
     padding: 65px 7%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
     gap: 50px;
-    background-color: #100D0D;
 }
 
 .about-text {
     width: 45%;
 }
 
-.about-text p:first-child {
+.about-text p:first-child,
+.restaurants-intro p:first-child {
     color: #B34A5A;
     letter-spacing: 3px;
-    font-size: 13px;
     margin-bottom: 20px;
 }
 
+.about-text p:first-child {
+    font-size: 13px;
+}
+
 .about-text h1 {
-    font-family: Georgia, serif;
     font-size: 48px;
-    font-weight: normal;
     margin-bottom: 25px;
 }
 
 .about-text p {
-    color: #C9BDB4;
     line-height: 1.8;
 }
 
@@ -184,9 +251,7 @@ a {
 }
 
 .about-image img {
-    width: 100%;
     height: 380px;
-    object-fit: cover;
     border-radius: 10px;
 }
 
@@ -199,9 +264,7 @@ a {
 .our-mission h2,
 .why-choose h2,
 .about-end h2 {
-    font-family: Georgia, serif;
     font-size: 36px;
-    font-weight: normal;
     margin-bottom: 22px;
 }
 
@@ -222,16 +285,19 @@ a {
     margin-top: 40px;
 }
 
-.features article {
-    flex: 1;
-    padding: 35px 25px;
+.features article,
+.restaurant-card {
     background-color: #211B19;
     border: 1px solid #382724;
     border-radius: 8px;
 }
 
+.features article {
+    flex: 1;
+    padding: 35px 25px;
+}
+
 .features h3 {
-    font-family: Georgia, serif;
     font-size: 22px;
     margin-bottom: 18px;
 }
@@ -241,24 +307,24 @@ a {
     line-height: 1.7;
 }
 
-.about-end {
+.about-end,
+.reservation-invitation {
     padding: 75px 10%;
     text-align: center;
     background-color: #641B28;
 }
 
-.about-end p {
+.about-end p,
+.reservation-invitation p {
     margin-bottom: 25px;
+}
+
+.about-end p {
     line-height: 1.7;
 }
 
 .about-end a {
-    display: inline-block;
-    color: white;
-    text-decoration: none;
-    padding: 13px 25px;
     border: 1px solid #E9DFD5;
-    border-radius: 25px;
 }
 
 .about-end a:hover {
@@ -273,16 +339,8 @@ a {
     background-color: #100D0D;
 }
 
-.restaurants-intro p:first-child {
-    color: #B34A5A;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
-}
-
 .restaurants-intro h1 {
-    font-family: Georgia, serif;
     font-size: 43px;
-    font-weight: normal;
     margin-bottom: 20px;
 }
 
@@ -291,11 +349,15 @@ a {
     line-height: 1.8;
 }
 
-
 .restaurant-list {
     padding: 80px 5%;
     text-align: center;
     background-color: #171313;
+}
+
+.restaurant-list h2 {
+    position: relative;
+    top: -30px;
 }
 
 .restaurant-container {
@@ -306,9 +368,6 @@ a {
 
 .restaurant-card {
     width: calc(25% - 19px);
-    background-color: #211B19;
-    border: 1px solid #382724;
-    border-radius: 8px;
     overflow: hidden;
     padding-bottom: 25px;
     text-align: left;
@@ -327,7 +386,6 @@ a {
 }
 
 .restaurant-card h3 {
-    font-family: Georgia, serif;
     font-size: 21px;
     padding: 18px 15px 10px;
 }
@@ -341,46 +399,18 @@ a {
 }
 
 .restaurant-card a {
-    display: inline-block;
     margin: 5px 15px;
     padding: 10px 16px;
-    background-color: #781727;
-    color: white;
-    text-decoration: none;
     border-radius: 20px;
 }
 
-.restaurant-card a:hover {
-    background-color: #A52C40;
-}
-.restaurant-list h2 {
-    position: relative;
-    top: -30px;
-}
-.reservation-invitation {
-    padding: 75px 10%;
-    text-align: center;
-    background-color: #641B28;
-}
-
 .reservation-invitation h2 {
-    font-family: Georgia, serif;
     font-size: 34px;
-    font-weight: normal;
     margin-bottom: 20px;
 }
 
-.reservation-invitation p {
-    margin-bottom: 25px;
-}
-
 .reservation-invitation a {
-    display: inline-block;
-    padding: 13px 25px;
-    color: white;
-    text-decoration: none;
     border: 1px solid white;
-    border-radius: 25px;
 }
 
 /* LOGIN AND REGISTER */
@@ -411,9 +441,7 @@ a {
 
 .login-content h1,
 .register-content h1 {
-    font-family: Georgia, serif;
     font-size: 38px;
-    font-weight: normal;
     margin-bottom: 15px;
 }
 
@@ -423,6 +451,8 @@ a {
     line-height: 1.6;
     margin-bottom: 25px;
 }
+
+/* FORMS */
 
 .form-group {
     margin-bottom: 20px;
@@ -434,7 +464,9 @@ a {
     font-size: 14px;
 }
 
-.form-group input {
+.form-group input,
+#reservationForm select,
+#reservationForm textarea {
     width: 100%;
     padding: 14px;
     background-color: #211B19;
@@ -464,21 +496,16 @@ a {
 }
 
 .login-content form button,
-.register-content form button {
+.register-content form button,
+.reserve-btn {
     width: 100%;
     padding: 14px;
-    background-color: #781727;
-    color: white;
-    border: none;
-    border-radius: 25px;
     font-size: 16px;
-    cursor: pointer;
-    transition: 0.3s;
 }
 
-.login-content form button:hover,
-.register-content form button:hover {
-    background-color: #A52C40;
+.login-content form button,
+.register-content form button {
+    transition: 0.3s;
 }
 
 .login-content .register-link,
@@ -492,12 +519,95 @@ a {
 .register-link a,
 .login-link a {
     color: #D58A91;
-    text-decoration: none;
 }
 
 .register-link a:hover,
 .login-link a:hover {
     color: white;
+}
+
+/* RESERVATION PAGE */
+
+.reservation {
+    width: 90%;
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #1A1515;
+    border: 1px solid #392525;
+    border-radius: 12px;
+}
+
+.reservation-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.reservation-title h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.reservation-title p {
+    color: #BDB0A7;
+}
+
+#reservationForm input,
+#reservationForm select,
+#reservationForm textarea {
+    padding: 13px;
+    border: 1px solid #49302C;
+}
+
+#reservationForm .form-row {
+    display: flex;
+    gap: 20px;
+}
+
+#reservationForm .form-row .form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+/* RESERVATION POPUP */
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(6px);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.popup-content {
+    background: rgba(35, 22, 22, 0.95);
+    border: 1px solid #781727;
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.popup-content h2 {
+    color: #D58A91;
+    margin-bottom: 15px;
+}
+
+.popup-content p {
+    color: #E9DFD5;
+    margin-bottom: 25px;
+}
+
+.popup-content button {
+    padding: 11px 35px;
+    font-size: 15px;
 }
 
 /* FOOTER */
@@ -510,7 +620,6 @@ a {
 }
 
 .footer h2 {
-    font-family: Georgia, serif;
     margin-bottom: 12px;
 }
 
@@ -539,7 +648,6 @@ a {
         flex-direction: column;
     }
 
-    .ballina > .ballina,
     .ballina-image,
     .about-text,
     .about-image {
@@ -550,18 +658,12 @@ a {
         font-size: 42px;
     }
 
-    .features,
-    .category-list {
+    .features {
         flex-wrap: wrap;
     }
 
     .restaurant-card {
         width: calc(50% - 13px);
-    }
-
-    .login-section,
-    .register-section {
-        justify-content: center;
     }
 }
 
@@ -576,8 +678,7 @@ a {
         font-size: 36px;
     }
 
-    .features,
-    .category-list {
+    .features {
         flex-direction: column;
     }
 
@@ -594,135 +695,4 @@ a {
     .restaurants-intro h1 {
         font-size: 32px;
     }
-}
-
-
-/* RESERVATION PAGE */
-
-.reservation {
-    width: 90%;
-    max-width: 650px;
-    margin: 60px auto;
-    padding: 40px;
-    background-color: #1A1515;
-    border: 1px solid #392525;
-    border-radius: 12px;
-}
-
-.reservation-title {
-    text-align: center;
-    margin-bottom: 30px;
-}
-
-.reservation-title h1 {
-    font-family: Georgia, serif;
-    font-size: 36px;
-    font-weight: normal;
-    margin-bottom: 12px;
-}
-
-.reservation-title p {
-    color: #BDB0A7;
-}
-
-#reservationForm .form-group {
-    margin-bottom: 20px;
-}
-
-#reservationForm input,
-#reservationForm select,
-#reservationForm textarea {
-    width: 100%;
-    padding: 13px;
-    background-color: #211B19;
-    border: 1px solid #49302C;
-    border-radius: 7px;
-    color: white;
-    outline: none;
-}
-
-#reservationForm .form-row {
-    display: flex;
-    gap: 20px;
-}
-
-#reservationForm .form-row .form-group {
-    flex: 1;
-    min-width: 0;
-}
-
-.reserve-btn {
-    width: 100%;
-    padding: 14px;
-    background-color: #781727;
-    color: white;
-    border: none;
-    border-radius: 25px;
-    cursor: pointer;
-    font-size: 16px;
-}
-
-.reserve-btn:hover {
-    background-color: #A52C40;
-}
-
-
-
-
-/* RESERVATION POPUP */
-
-.popup {
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-
-    background: rgba(0, 0, 0, 0.65);
-    backdrop-filter: blur(6px);
-
-    justify-content: center;
-    align-items: center;
-
-    z-index: 9999;
-}
-
-.popup-content {
-    background: rgba(35, 22, 22, 0.95);
-    border: 1px solid #781727;
-
-    padding: 40px;
-    width: 350px;
-
-    text-align: center;
-    border-radius: 15px;
-
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
-}
-
-.popup-content h2 {
-    color: #D58A91;
-    margin-bottom: 15px;
-}
-
-.popup-content p {
-    color: #E9DFD5;
-    margin-bottom: 25px;
-}
-
-.popup-content button {
-    background: #781727;
-    color: white;
-
-    padding: 11px 35px;
-    border: none;
-    border-radius: 25px;
-
-    cursor: pointer;
-    font-size: 15px;
-}
-
-.popup-content button:hover {
-    background: #A52C40;
 }
